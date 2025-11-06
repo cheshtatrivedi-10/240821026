@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android=" http://schemas.android.com/apk/res/android "
+    xmlns:android2="http://schemas.android.com/apk/res/android"
+    xmlns:app=" http://schemas.android.com/apk/res-auto "
+    xmlns:tools=" http://schemas.android.com/tools "
+    android2:layout_height=""
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android2:layout_width="match_parent"
+        android2:layout_height=""
+
+    <EditText
+        android2:layout_width="wrap_content"
+        android:hint="Enter ID"
+        android:id="@+id/id"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:textSize="25dp" />
+
+    <EditText
+        android:hint="Enter Name"
+        android:id="@+id/name"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:textSize="25dp" />
+
+    <EditText
+        android:hint="Enter email"
+        android:id="@+id/email"
+        android:inputType="textPersonName"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:textSize="25dp" />
+
+    <EditText
+        android:hint="Enter Enrollment No."
+        android:id="@+id/Enrollment No."
+        android:inputType="number"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:textSize="25dp" />
+
+
+    <Button
+        android:id="@+id/insert"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:text="Insert" />
+
+
+    <Button
+        android:id="@+id/display"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:text="Display" />
+
+    <TextView
+        android2:id="@+id/textView"
+        android2:layout_width="wrap_content"
+        android2:layout_height="wrap_content"
+        android2:layout_weight="1"
+        android2:text="TextView" />
+
+</LinearLayout>
+
